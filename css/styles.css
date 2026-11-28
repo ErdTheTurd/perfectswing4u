@@ -606,41 +606,7 @@ a.btn-gold:hover,
   }
 }
 
-/* Interior shots — real aspect ratios, no overlays */
-.shot {
-  margin: 0;
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: var(--sand);
-}
-
-.shot img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.shot-portrait img {
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center 22%;
-}
-
 /* Process — numbered, not icon cards */
-.process-body {
-  display: grid;
-  gap: 1.75rem;
-  align-items: start;
-}
-
-@media (min-width: 900px) {
-  .process-body {
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: 2.5rem;
-  }
-}
-
 .steps {
   display: grid;
   gap: 0;
@@ -841,15 +807,6 @@ a.btn-gold:hover,
   .tech-intro .sub {
     margin-bottom: 0;
   }
-}
-
-.tech-shot {
-  margin-top: 1.35rem;
-  max-width: 22rem;
-}
-
-.section-forest .shot {
-  border-color: rgba(247, 240, 230, 0.18);
 }
 
 .tech-list {
@@ -1103,11 +1060,6 @@ a.btn-gold:hover,
     gap: 2.5rem;
     align-items: start;
   }
-}
-
-.visit-photos {
-  display: grid;
-  gap: 1rem;
 }
 
 .visit-photo {

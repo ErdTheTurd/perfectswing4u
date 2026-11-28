@@ -102,12 +102,6 @@
       footerTag: "Indoor golf academy · El Paso, TX",
       follow: "Follow",
       rights: "© Perfect Swing 4U Golf Academy",
-      altBaySwing:
-        "Adult golfer at the top of a backswing in the indoor simulator bay, facing a golf course on the projection screen with a green hitting mat and turf",
-      altBayScreen:
-        "Indoor simulator bay with a golf course on the screen, green hitting mat, golf balls, and orange alignment sticks in a bag",
-      altProShopClubs:
-        "Pro shop floor with a Mizuno club display rack, staff bags, and Titleist and PXG bags by the window",
     },
     es: {
       skip: "Saltar al contenido",
@@ -207,12 +201,6 @@
       footerTag: "Academia de golf bajo techo · El Paso, TX",
       follow: "Síguenos",
       rights: "© Perfect Swing 4U Golf Academy",
-      altBaySwing:
-        "Golfista adulto en la cima del backswing en la bahía del simulador bajo techo, frente a un campo en la pantalla de proyección con tapete verde y césped",
-      altBayScreen:
-        "Bahía del simulador bajo techo con un campo en la pantalla, tapete verde, pelotas y varillas de alineación naranjas en una bolsa",
-      altProShopClubs:
-        "Piso de la tienda de golf con exhibidor de palos Mizuno, bolsas de staff y bolsas Titleist y PXG junto a la ventana",
     },
   };
 
@@ -232,10 +220,6 @@
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
       var key = el.getAttribute("data-i18n");
       if (pack[key] != null) el.textContent = pack[key];
-    });
-    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
-      var key = el.getAttribute("data-i18n-alt");
-      if (pack[key] != null) el.setAttribute("alt", pack[key]);
     });
     var yaser = document.getElementById("yaser-bio");
     var memo = document.getElementById("memo-bio");
