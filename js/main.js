@@ -34,7 +34,7 @@
       step3t: "Walk out with a clear fix",
       step3d:
         "We pick one or two changes that actually move your swing. You leave with drills for the range and the course.",
-      priceTitle: "Posted prices. Full hours.",
+      priceTitle: "Prices up front.",
       priceSub: "You work with one coach. FlightScope and video are in the hour. Book on Square.",
       pPrivate: "Private Lesson",
       pPrivateDesc: "60 min · FlightScope & video",
@@ -55,7 +55,7 @@
         "Three 60-minute swing lessons and two 30-minute Capto putting sessions. Five visits, one plan.",
       policy:
         "Reschedule with 24 hours’ notice. No-shows forfeit 50% of the lesson fee. All booking goes through Square.",
-      techTitle: "Gear on the bay",
+      techTitle: "The tech in the room.",
       techSub: "Here’s what FlightScope, video, Capto, and fittings do in a lesson.",
       tech1t: "FlightScope",
       tech1m: "Launch monitor · every full swing",
@@ -73,7 +73,7 @@
       tech4m: "Driver · irons · full bag",
       tech4d:
         "Head, shaft, loft, flex, length, lie, and grip set to your FlightScope numbers. Driver $60, irons $80, full bag $160. Memo handles fittings.",
-      coachTitle: "Coaches on the bay",
+      coachTitle: "Meet Yaser and Memo.",
       coachSub:
         "PGA, TPI, Capto, and ADM on staff. First-timers through high school. Women, military, and veterans are welcome.",
       yaserRole: "Head coach & founder",
@@ -81,7 +81,7 @@
       memoRole: "Instructor & club fitting specialist",
       memoCred: "Club fitting specialist",
       brandsTitle: "Pro shop brands",
-      reviewsTitle: "Notes from booked golfers",
+      reviewsTitle: "From golfers who booked.",
       reviewsSub: "Posted on perfectswing4u.org. We didn’t edit them.",
       visitTitle: "We’re on N Mesa",
       visitSub: "On Mesa, next to Another Broken Egg Cafe.",
@@ -96,9 +96,9 @@
       bookLabel: "Booking",
       bookBody:
         "Square only. Reschedule with 24 hours’ notice. Miss without notice and you forfeit 50%.",
-      ctaTitle: "Book on Square. Open Mon‑Fri 10am‑7pm.",
+      ctaTitle: "Book your hour on Square.",
       ctaCopy:
-        "Call (915) 449-3613, or walk in if a coach is free. Bring your clubs, or use ours.",
+        "Open Mon‑Fri 10am‑7pm. Call (915) 449-3613, or walk in if a coach is free. Bring your clubs, or use ours.",
       footerTag: "Indoor golf academy · El Paso, TX",
       follow: "Follow",
       rights: "© Perfect Swing 4U Golf Academy",
@@ -133,7 +133,7 @@
       step3t: "Sal con un ajuste claro",
       step3d:
         "Elegimos uno o dos cambios que de verdad muevan tu swing. Te vas con ejercicios para el campo de práctica y el campo.",
-      priceTitle: "Precios puestos. Horas completas.",
+      priceTitle: "Precios claros.",
       priceSub: "Trabajas con un entrenador. FlightScope y video van en la hora. Reserva en Square.",
       pPrivate: "Clase privada",
       pPrivateDesc: "60 min · FlightScope y video",
@@ -154,7 +154,7 @@
         "Tres clases de swing de 60 minutos y dos sesiones Capto de 30 minutos. Cinco visitas, un plan.",
       policy:
         "Reprograma con 24 horas de aviso. Si faltas sin aviso, pierdes el 50% de la clase. Toda reserva va por Square.",
-      techTitle: "Equipo en la bahía",
+      techTitle: "La tecnología en la sala.",
       techSub: "Esto es lo que hacen FlightScope, video, Capto y el ajuste de palos en una clase.",
       tech1t: "FlightScope",
       tech1m: "Monitor de lanzamiento · cada swing completo",
@@ -172,7 +172,7 @@
       tech4m: "Driver · hierros · bolsa completa",
       tech4d:
         "Cabeza, varilla, loft, flexibilidad, largo, lie y grip alineados a tus números de FlightScope. Driver $60, hierros $80, bolsa completa $160. Memo se encarga del ajuste.",
-      coachTitle: "Entrenadores en la bahía",
+      coachTitle: "Conoce a Yaser y Memo.",
       coachSub:
         "PGA, TPI, Capto y ADM en el equipo. Desde el primer día hasta preparatoria. Mujeres, militares y veteranos son bienvenidos.",
       yaserRole: "Entrenador principal y fundador",
@@ -180,7 +180,7 @@
       memoRole: "Instructor y especialista en ajuste de palos",
       memoCred: "Especialista en ajuste de palos",
       brandsTitle: "Marcas de la tienda de golf",
-      reviewsTitle: "Notas de golfistas que reservaron",
+      reviewsTitle: "De golfistas que reservaron.",
       reviewsSub: "Publicado en perfectswing4u.org. No lo editamos.",
       visitTitle: "Estamos en N Mesa",
       visitSub: "En Mesa, junto a Another Broken Egg Cafe.",
@@ -195,9 +195,9 @@
       bookLabel: "Reservas",
       bookBody:
         "Solo Square. Reprograma con 24 horas de aviso. Si faltas sin aviso, pierdes el 50%.",
-      ctaTitle: "Reserva en Square. Abierto Lun‑Vie 10am‑7pm.",
+      ctaTitle: "Reserva tu hora en Square.",
       ctaCopy:
-        "Llama al (915) 449-3613, o entra si hay entrenador libre. Trae tus palos, o usa los nuestros.",
+        "Abierto Lun‑Vie 10am‑7pm. Llama al (915) 449-3613, o entra si hay entrenador libre. Trae tus palos, o usa los nuestros.",
       footerTag: "Academia de golf bajo techo · El Paso, TX",
       follow: "Síguenos",
       rights: "© Perfect Swing 4U Golf Academy",
