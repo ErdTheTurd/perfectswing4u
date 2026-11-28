@@ -14,17 +14,17 @@
       navVisit: "Visit",
       ctaBook: "Book a lesson",
       ctaMap: "Directions",
-      heroTitle: "Come hit indoors on N\u00A0Mesa.",
+      heroTitle: "Full‑hour lessons indoors on N\u00A0Mesa.",
       heroLead:
-        "Cool bay on Mesa. Every shot gets FlightScope numbers, video from two angles, and Capto on the putter when you need it. Lessons and fittings with Yaser Garcia and Memo Vega.",
+        "Climate-controlled bay on Mesa. Every shot gets FlightScope numbers, video from two angles, and Capto on the putter when you need it. Lessons and fittings with Yaser Garcia and Memo Vega.",
       heroMetaAddr: "5864 N Mesa St, Suite A",
       heroMetaHours: "Mon‑Fri 10am‑7pm",
       heroMetaClosed: "Closed weekends",
       aboutTitle: "Out of the heat. Onto the mat.",
       aboutCopy:
-        "On Mesa, next to Another Broken Egg Cafe. Full‑hour lessons, club fittings, and a pro shop. No tee times. No waiting on weather. Walk in when a coach is free. Need a set? Clubs are here.",
-      processTitle: "How a lesson runs",
-      processSub: "Book on Square. Sixty minutes. Something you can practice tomorrow.",
+        "On Mesa, next to Another Broken Egg Cafe. Full‑hour lessons, club fittings, and a pro shop. No tee times. No waiting on weather. Walk in when a coach is free. Clubs on hand if you don’t bring yours.",
+      processTitle: "One hour. One clear fix.",
+      processSub: "Book on Square. One hour. A drill you take to the range.",
       step1t: "Grab a time on Square",
       step1d:
         "Book online, call (915) 449-3613, or walk in if a coach is free. Give 24 hours if you need to move it. Miss without notice and you forfeit 50%.",
@@ -33,8 +33,8 @@
         "FlightScope logs ball speed, launch, spin, and carry on every shot. Face-on and down-the-line video. Capto on the putter for path, face, and tempo.",
       step3t: "Walk out with a clear fix",
       step3d:
-        "We pick one or two changes that actually move your swing. Not a laundry list. You leave with drills for the range and the course.",
-      priceTitle: "What it costs. What you get.",
+        "We pick one or two changes that actually move your swing. You leave with drills for the range and the course.",
+      priceTitle: "Posted prices. Full hours.",
       priceSub: "You work with one coach. FlightScope and video are in the hour. Book on Square.",
       pPrivate: "Private Lesson",
       pPrivateDesc: "60 min · FlightScope & video",
@@ -54,7 +54,7 @@
       pBundleDesc:
         "Three 60-minute swing lessons and two 30-minute Capto putting sessions. Five visits, one plan.",
       policy:
-        "Need to reschedule? Give 24 hours. No-shows forfeit 50% of the lesson fee. All booking goes through Square.",
+        "Reschedule with 24 hours’ notice. No-shows forfeit 50% of the lesson fee. All booking goes through Square.",
       techTitle: "Gear on the bay",
       techSub: "Here’s what FlightScope, video, Capto, and fittings do in a lesson.",
       tech1t: "FlightScope",
@@ -73,7 +73,7 @@
       tech4m: "Driver · irons · full bag",
       tech4d:
         "Head, shaft, loft, flex, length, lie, and grip set to your FlightScope numbers. Driver $60, irons $80, full bag $160. Memo handles fittings.",
-      coachTitle: "Who you’ll work with",
+      coachTitle: "Coaches on the bay",
       coachSub:
         "PGA, TPI, Capto, and ADM on staff. First-timers through high school. Women, military, and veterans are welcome.",
       yaserRole: "Head coach & founder",
@@ -81,7 +81,7 @@
       memoRole: "Instructor & club fitting specialist",
       memoCred: "Club fitting specialist",
       brandsTitle: "Pro shop brands",
-      reviewsTitle: "What golfers said after booking",
+      reviewsTitle: "Notes from booked golfers",
       reviewsSub: "Posted on perfectswing4u.org. We didn’t edit them.",
       visitTitle: "We’re on N Mesa",
       visitSub: "On Mesa, next to Another Broken Egg Cafe.",
@@ -95,7 +95,7 @@
       contactLabel: "Contact",
       bookLabel: "Booking",
       bookBody:
-        "Square only. Give 24 hours to reschedule. Miss without notice and you forfeit 50%.",
+        "Square only. Reschedule with 24 hours’ notice. Miss without notice and you forfeit 50%.",
       ctaTitle: "Book on Square. Open Mon‑Fri 10am‑7pm.",
       ctaCopy:
         "Call (915) 449-3613, or walk in if a coach is free. Bring your clubs, or use ours.",
@@ -113,17 +113,17 @@
       navVisit: "Visita",
       ctaBook: "Reservar clase",
       ctaMap: "Cómo llegar",
-      heroTitle: "Ven a pegar bajo techo en N\u00A0Mesa.",
+      heroTitle: "Lecciones de una hora completa bajo techo en N\u00A0Mesa.",
       heroLead:
-        "Bahía fresca en Mesa. Cada golpe sale con números FlightScope, video desde dos ángulos y Capto en el putter cuando lo necesitas. Clases y ajuste de palos con Yaser Garcia y Memo Vega.",
+        "Bahía con clima controlado en Mesa. Cada golpe sale con números FlightScope, video desde dos ángulos y Capto en el putter cuando lo necesitas. Clases y ajuste de palos con Yaser Garcia y Memo Vega.",
       heroMetaAddr: "5864 N Mesa St, Suite A",
       heroMetaHours: "Lun‑Vie 10am‑7pm",
       heroMetaClosed: "Cerrado fines de semana",
       aboutTitle: "Fuera del calor. Al tapete.",
       aboutCopy:
-        "En Mesa, junto a Another Broken Egg Cafe. Lecciones de una hora completa, ajuste de palos y tienda de golf. Sin horarios de salida. Sin esperar al clima. Entra si hay entrenador libre. ¿Necesitas un juego? Hay palos aquí.",
-      processTitle: "Así corre una clase",
-      processSub: "Reserva en Square. Sesenta minutos. Algo que puedes practicar mañana.",
+        "En Mesa, junto a Another Broken Egg Cafe. Lecciones de una hora completa, ajuste de palos y tienda de golf. Sin horarios de salida. Sin esperar al clima. Entra si hay entrenador libre. Hay palos a la mano si no traes los tuyos.",
+      processTitle: "Una hora. Un ajuste claro.",
+      processSub: "Reserva en Square. Una hora. Un ejercicio que te llevas al campo de práctica.",
       step1t: "Agarra un horario en Square",
       step1d:
         "Reserva en línea, llama al (915) 449-3613, o entra si hay entrenador libre. Avisa con 24 horas si necesitas moverla. Si faltas sin aviso, pierdes el 50%.",
@@ -132,8 +132,8 @@
         "FlightScope registra velocidad de la pelota, lanzamiento, efecto y distancia de vuelo (carry) en cada golpe. Video de frente y desde atrás. Capto en el putter para trayectoria, cara y ritmo.",
       step3t: "Sal con un ajuste claro",
       step3d:
-        "Elegimos uno o dos cambios que de verdad muevan tu swing. No una lista larga. Te vas con ejercicios para el campo de práctica y el campo.",
-      priceTitle: "Cuánto cuesta. Qué incluye.",
+        "Elegimos uno o dos cambios que de verdad muevan tu swing. Te vas con ejercicios para el campo de práctica y el campo.",
+      priceTitle: "Precios puestos. Horas completas.",
       priceSub: "Trabajas con un entrenador. FlightScope y video van en la hora. Reserva en Square.",
       pPrivate: "Clase privada",
       pPrivateDesc: "60 min · FlightScope y video",
@@ -153,7 +153,7 @@
       pBundleDesc:
         "Tres clases de swing de 60 minutos y dos sesiones Capto de 30 minutos. Cinco visitas, un plan.",
       policy:
-        "¿Necesitas reprogramar? Avisa con 24 horas. Si faltas sin aviso, pierdes el 50% de la clase. Toda reserva va por Square.",
+        "Reprograma con 24 horas de aviso. Si faltas sin aviso, pierdes el 50% de la clase. Toda reserva va por Square.",
       techTitle: "Equipo en la bahía",
       techSub: "Esto es lo que hacen FlightScope, video, Capto y el ajuste de palos en una clase.",
       tech1t: "FlightScope",
@@ -172,7 +172,7 @@
       tech4m: "Driver · hierros · bolsa completa",
       tech4d:
         "Cabeza, varilla, loft, flexibilidad, largo, lie y grip alineados a tus números de FlightScope. Driver $60, hierros $80, bolsa completa $160. Memo se encarga del ajuste.",
-      coachTitle: "Con quién vas a trabajar",
+      coachTitle: "Entrenadores en la bahía",
       coachSub:
         "PGA, TPI, Capto y ADM en el equipo. Desde el primer día hasta preparatoria. Mujeres, militares y veteranos son bienvenidos.",
       yaserRole: "Entrenador principal y fundador",
@@ -180,7 +180,7 @@
       memoRole: "Instructor y especialista en ajuste de palos",
       memoCred: "Especialista en ajuste de palos",
       brandsTitle: "Marcas de la tienda de golf",
-      reviewsTitle: "Lo que dijeron golfistas después de reservar",
+      reviewsTitle: "Notas de golfistas que reservaron",
       reviewsSub: "Publicado en perfectswing4u.org. No lo editamos.",
       visitTitle: "Estamos en N Mesa",
       visitSub: "En Mesa, junto a Another Broken Egg Cafe.",
@@ -194,7 +194,7 @@
       contactLabel: "Contacto",
       bookLabel: "Reservas",
       bookBody:
-        "Solo Square. Avisa con 24 horas para reprogramar. Si faltas sin aviso, pierdes el 50%.",
+        "Solo Square. Reprograma con 24 horas de aviso. Si faltas sin aviso, pierdes el 50%.",
       ctaTitle: "Reserva en Square. Abierto Lun‑Vie 10am‑7pm.",
       ctaCopy:
         "Llama al (915) 449-3613, o entra si hay entrenador libre. Trae tus palos, o usa los nuestros.",
